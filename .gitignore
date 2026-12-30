@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+csv_final/
+data/
+*_train.csv
+*_test.csv
+*_edges.csv
